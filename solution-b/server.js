@@ -52,8 +52,8 @@ app.patch("/notes/:id", (req, res) => {
 
   const { subject, text } = req.body;
 
-  // check if both subject and text are defined
-  if ((subject === undefined && text === undefined) || (subject !== undefined && !subject) || (text !== undefined && !text)) {
+  // Reject the request if neither subject nor text is provided
+  if (!subject && !text) {
     return res.status(400).json({ message: "Subject and text cannot be empty" });
   }
 
@@ -88,7 +88,7 @@ app.use((error, _req, res, _next) => {
   return res.status(500).json({ message: "Server error" });
 });
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3002;
 app.listen(PORT, () => {
   console.log(`Note-Taking API is running at http://localhost:${PORT}`);
 });
