@@ -23,4 +23,8 @@ So I have setup my node/nodemon server and implemented all routes:
 
 ---
 
+### Update: I have completed my project and ready for merging
+
+---
+
 > Ezekwenna Chukwunonso - Dantel
