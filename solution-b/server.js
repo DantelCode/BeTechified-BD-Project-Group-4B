@@ -88,7 +88,12 @@ app.use((error, _req, res, _next) => {
   return res.status(500).json({ message: "Server error" });
 });
 
-const PORT = process.env.PORT || 3002;
-app.listen(PORT, () => {
-  console.log(`Note-Taking API is running at http://localhost:${PORT}`);
-});
+const PORT = process.env.PORT;
+if (!PORT) {
+  console.log("No .env file containing PORT has been found.");
+  return;
+} else {
+  app.listen(PORT, () => {
+    console.log(`Note-Taking API is running at http://localhost:${PORT}`);
+  });
+}

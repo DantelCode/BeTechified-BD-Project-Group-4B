@@ -12,18 +12,18 @@ Expected Deliverables:
 # Setup guide for Group 4
 
 ### Github Project Link:
-> https://github.com/DantelCode/BeTechified-BD-Project-Group-4B.git
+> https://github.com/DantelCode/BeTechified-BD-Project-Group-4.git
 
 ---
 
 ### Step 1: Clone the project repo
-> git clone https://github.com/DantelCode/BeTechified-BD-Project-Group-4B.git
+> git clone https://github.com/DantelCode/BeTechified-BD-Project-Group-4.git
 
 ---
 
 ### Step 2: Move into your sub-group folder
 Replace 'b' with your sub-group letter
-> cd BeTechified-BD-Project-Group-4B/solution-b
+> cd BeTechified-BD-Project-Group-4/solution-b
 
 ---
 
@@ -58,7 +58,7 @@ Replace 'b' with your sub-group and replace \<name\> with you name
 ---
 
 ### Step 6: Testing with Thunder Client Extension
-`Install Thunder Client From VSCode Extensions Tab`
+`Install Thunder Client From VSCode Extensions Tab Or Use Postman Software`
 
 ---
 
